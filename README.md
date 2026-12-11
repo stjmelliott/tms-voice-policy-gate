@@ -1,3 +1,5 @@
+![EXSPEEDITE TMS Voice Policy Gate](https://exspeedite.com/assets/brand-blast/github-banner-voice-policy-gate-1280x640.png)
+
 # @exspeedite/tms-voice-policy-gate
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](./LICENSE)
