@@ -1,0 +1,49 @@
+{
+  "name": "@exspeedite/tms-voice-policy-gate",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic 3-Lock Opt-In, Office/Driver/Mechanic Portal Isolation, Two-Level Office Scoping, Safety Rungs 0-3, and Risk Tiers 0-3 Policy Gate engine for enterprise TMS voice and AI workflows.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "tms",
+    "freight",
+    "voice-ai",
+    "ai-governance",
+    "policy-gate",
+    "rbac",
+    "webmcp",
+    "mcp",
+    "safety-rungs",
+    "human-in-the-loop",
+    "trucking",
+    "logistics",
+    "zero-dependency",
+    "exspeedite"
+  ],
+  "author": "Exspeedite LLC <support@exspeedite.com> (https://exspeedite.com/)",
+  "license": "MIT",
+  "homepage": "https://exspeedite.com/exspeedite-voice-os",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/exspeedite-tms-voice-policy-gate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stjmelliott/exspeedite-tms-voice-policy-gate/issues",
+    "email": "support@exspeedite.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

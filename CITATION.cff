@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "EXSPEEDITE TMS Voice Policy Gate — Deterministic 3-Lock Opt-In, Portal Isolation & Risk Tiers 0-3 AI Governance Engine"
+message: "If you use this open-source AI voice governance and RBAC policy gate in enterprise software or research, please cite it as below."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Exspeedite LLC"
+  - name: "Exspeedite LLC"
+    city: "Minneapolis"
+    region: "MN"
+    country: "US"
+    website: "https://exspeedite.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/stjmelliott/tms-voice-policy-gate"
+url: "https://exspeedite.com/exspeedite-voice-os"
+keywords:
+  - ai-governance
+  - rbac
+  - voice-ai
+  - freight
+  - logistics
+  - tms
+  - exspeedite
